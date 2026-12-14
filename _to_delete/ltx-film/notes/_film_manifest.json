@@ -1,0 +1,85 @@
+{
+ "k": [
+  {
+   "d": "/assets/film/k1.webp",
+   "m": "/assets/film/k1-m.webp",
+   "s": "/assets/film/k1-s.webp"
+  },
+  {
+   "d": "/assets/film/k2.webp",
+   "m": "/assets/film/k2-m.webp",
+   "s": "/assets/film/k2-s.webp"
+  },
+  {
+   "d": "/assets/film/k3.webp",
+   "m": "/assets/film/k3-m.webp",
+   "s": "/assets/film/k3-s.webp"
+  },
+  {
+   "d": "/assets/film/k4.webp",
+   "m": "/assets/film/k4-m.webp",
+   "s": "/assets/film/k4-s.webp"
+  },
+  {
+   "d": "/assets/film/k5.webp",
+   "m": "/assets/film/k5-m.webp",
+   "s": "/assets/film/k5-s.webp"
+  },
+  {
+   "d": "/assets/film/k6.webp",
+   "m": "/assets/film/k6-m.webp",
+   "s": "/assets/film/k6-s.webp"
+  },
+  {
+   "d": "/assets/film/k7.webp",
+   "m": "/assets/film/k7-m.webp",
+   "s": "/assets/film/k7-s.webp"
+  }
+ ],
+ "c": [
+  {
+   "mp4": "/assets/film/c1.mp4",
+   "m": "/assets/film/c1-m.mp4",
+   "d": 1.334,
+   "kb": false
+  },
+  {
+   "mp4": "/assets/film/c2.mp4",
+   "m": "/assets/film/c2-m.mp4",
+   "d": 1.125,
+   "kb": false
+  },
+  {
+   "mp4": "/assets/film/c3.mp4",
+   "m": "/assets/film/c3-m.mp4",
+   "d": 0.959,
+   "kb": false
+  },
+  {
+   "mp4": "/assets/film/c4.mp4",
+   "m": "/assets/film/c4-m.mp4",
+   "d": 1.209,
+   "kb": false
+  },
+  {
+   "mp4": "/assets/film/c5.mp4",
+   "m": "/assets/film/c5-m.mp4",
+   "d": 1.959,
+   "kb": false
+  },
+  {
+   "mp4": "/assets/film/c6.mp4",
+   "m": "/assets/film/c6-m.mp4",
+   "d": 1.375,
+   "kb": false
+  }
+ ],
+ "qc": {
+  "c1": "\u043a\u0430\u0434\u0440\u044b 18\u201334: \u0445\u043b\u044b\u0441\u0442-\u043f\u0430\u043d\u043e\u0440\u0430\u043c\u0430, \u0441\u043c\u0430\u0437, \u0442\u0451\u043c\u043d\u043e\u0435 \u043f\u044f\u0442\u043d\u043e \u0432 \u0446\u0435\u043d\u0442\u0440\u0435 (\u043f\u043e\u0445\u043e\u0436\u0435 \u043d\u0430 \u0444\u0438\u0433\u0443\u0440\u0443); \u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b 0\u201317, 35\u201348",
+  "c2": "\u043a\u0430\u0434\u0440\u044b 14\u201335: \u043a\u0440\u0430\u0441\u043d\u043e\u0435 \u0440\u0430\u0437\u043c\u044b\u0442\u043e\u0435 \u00ab\u043d\u0435\u0447\u0442\u043e\u00bb \u043d\u0430\u0434 \u0441\u0442\u043e\u043b\u043e\u043c (\u043a\u0430\u043a \u0440\u0443\u043a\u0430), \u0441\u043c\u0430\u0437 \u0438 \u0445\u043b\u044b\u0441\u0442; \u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b 0\u201313, 36\u201348",
+  "c3": "\u043a\u0430\u0434\u0440\u044b 10\u201335: \u043f\u043e\u043b-\u0448\u0430\u0448\u043a\u0430 \u00ab\u043f\u043b\u0430\u0432\u0438\u0442\u0441\u044f\u00bb \u043f\u044f\u0442\u043d\u0430\u043c\u0438, \u043c\u0435\u0431\u0435\u043b\u044c \u043c\u043e\u0440\u0444\u0438\u0442 \u043f\u0440\u0438 \u043f\u043e\u0434\u044a\u0451\u043c\u0435 \u043a\u0430\u043c\u0435\u0440\u044b; \u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b 0\u20139, 36\u201348",
+  "c4": "\u043a\u0430\u0434\u0440\u044b 10\u201329: \u0431\u0435\u043b\u044b\u0435 \u0444\u0438\u0433\u0443\u0440\u044b \u0432 \u043a\u0430\u0434\u0440\u0435 (\u043d\u043e\u0433\u0438/\u0444\u0430\u0440\u0442\u0443\u043a \u2014 \u043b\u044e\u0434\u0438), \u0441\u043c\u0430\u0437; \u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b 0\u20139, 30\u201348",
+  "c5": "\u043a\u0430\u0434\u0440 17\u219220: \u0436\u0451\u0441\u0442\u043a\u0430\u044f \u0441\u043a\u043b\u0435\u0439\u043a\u0430 \u043f\u0435\u0447\u044c \u2192 \u0440\u0430\u0437\u0434\u0430\u0447\u0430 (\u0437\u0430\u043c\u0435\u043d\u0435\u043d\u0430 \u0440\u0430\u0441\u0442\u0432\u043e\u0440\u0435\u043d\u0438\u0435\u043c); \u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b 0\u201317, 20\u201348",
+  "c6": "\u043a\u0430\u0434\u0440\u044b 21\u201336: \u0445\u043b\u044b\u0441\u0442 \u0447\u0435\u0440\u0435\u0437 \u0437\u0430\u043b, \u0442\u0451\u043c\u043d\u0430\u044f \u0432\u0435\u0440\u0442\u0438\u043a\u0430\u043b\u044c\u043d\u0430\u044f \u0444\u0438\u0433\u0443\u0440\u0430 \u0432 \u0441\u043c\u0430\u0437\u0435; \u043e\u0441\u0442\u0430\u0432\u043b\u0435\u043d\u044b 0\u201320, 37\u201348"
+ }
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://da-lino-den-bosch.krasnovaanastasiia.workers.dev/sitemap.xml
